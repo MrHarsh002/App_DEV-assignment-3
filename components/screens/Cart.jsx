@@ -1,4 +1,4 @@
-import { FlatList, Image, StyleSheet, Text, View } from 'react-native'
+import { FlatList, Image, StyleSheet, Text, TouchableOpacity, View } from 'react-native'
 import React from 'react'
 import { SafeAreaView } from 'react-native-safe-area-context'
 import Feather from '@expo/vector-icons/Feather';
@@ -40,9 +40,11 @@ const Cart = () => {
           <Text style={{color: "white", fontSize: 20}}>$3980</Text>
         </View>
       </View>
-      <View style={{alignItems: "center", padding: 12, borderRadius: 12, backgroundColor: '#006affff', marginVertical: 50 }}>
-        <Text style={{color: "white"}}>PAY NOW</Text>
+      <TouchableOpacity>
+        <View style={{alignItems: "center", padding: 12, borderRadius: 12, backgroundColor: '#006affff', marginVertical: 50 }}>
+          <Text style={{color: "white"}}>PAY NOW</Text>
       </View>
+        </TouchableOpacity>
     </SafeAreaView>
   )
 }
